@@ -240,5 +240,4 @@ AI was used to **augment reasoning and productivity**, not to autonomously desig
 
 ## Credits
 
-- Built with **Rutvik Barbhai** ([@rutvikbarbhai](https://github.com/rutvikbarbhai)). The n8n workflow was developed in his n8n workspace.
-- **Collaborator:** Vishal Vanjani
+Built together by **Rutvik Barbhai** ([@rutvikbarbhai](https://github.com/rutvikbarbhai)) and **Vishal Vanjani**. The n8n workflow was developed in Rutvik's n8n workspace.
