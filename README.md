@@ -238,4 +238,7 @@ AI was used to **augment reasoning and productivity**, not to autonomously desig
 - External systems are mocked for demonstration  
 - Built strictly for **educational and architectural demonstration purposes**
 
----
+## Credits
+
+- Built with **Rutvik Barbhai** ([@rutvikbarbhai](https://github.com/rutvikbarbhai)). The n8n workflow was developed in his n8n workspace.
+- **Collaborator:** Vishal Vanjani
